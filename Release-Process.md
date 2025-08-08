@@ -16,6 +16,7 @@ The workflow will handle everything else. **All deployments to nuget.org require
 
 ## Release-time checklist
 
+- Run `public-api-mark-shipped.ps1` to update `PublicAPI.*.txt` files.
 - Ensure [schema.json](https://github.com/SteeltoeOSS/Schema) is up to date. If necessary, create a git tag and copy the latest schema to [Documentation](https://github.com/SteeltoeOSS/Documentation).
 - Review [documentation](https://github.com/SteeltoeOSS/Documentation) and [samples](https://github.com/SteeltoeOSS/Samples) for references to `github.com/SteeltoeOSS/Steeltoe` and ensure all links point to the proper branches.
 - If there are pending updates for documentation (https://steeltoe.io): use the [stage-prod-swap](https://github.com/SteeltoeOSS/Documentation/actions/workflows/stage-prod-swap.yml) action to swap the staging slot into production.
