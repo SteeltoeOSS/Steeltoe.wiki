@@ -22,6 +22,8 @@ It is recommended to run the latest patch version for the targeted Steeltoe rele
 
 | Steeltoe Version | Release Date       | End of Life Date | .NET Runtime Version  |
 | ---------------- | ------------       | ---------------- | --------------------  |
+| 4.0.0            | September 4, 2025  | September 2028   | .NET 8 - 9 | 
+| 3.3.0            | September 4, 2025  | September 2026   | .NET 6 - 8* | 
 | 3.2.0            | May 26, 2022       | May 26, 2023     | .NET Core 3.1, .NET 5 - 6 |
 | 3.1.0            | July 13, 2021      | July 31, 2022    | .NET Core 3.1, .NET 5 |
 | 3.0.0            | August 21, 2020    | August 31, 2023  | .NET Core 3.1 |
@@ -33,6 +35,8 @@ It is recommended to run the latest patch version for the targeted Steeltoe rele
 | 2.0.0            | February 15, 2018  | December 31, 2021| .NET Framework 4.6.1 - 4.8, .NET Core 2.0 - 3.1 |
 | 1.1.0            | September 15, 2017 | August 31, 2019  | .NET Framework 4.5.2 - 4.7, .NET Core 1.0 - 1.1 |
 | 1.0.0            | March 31, 2017     | August 31, 2019  | .NET Framework 4.5.2 - 4.6.2, .NET Core 1.0 - 1.1 |
+
+\* Integration, Messaging and Stream are supported on .NET 6 only.
 
 > [!NOTE]
 > For each release, we list the original release date, along with the .NET versions supported at that moment in time.
