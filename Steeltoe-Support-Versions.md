@@ -22,6 +22,7 @@ It is recommended to run the latest patch version for the targeted Steeltoe rele
 
 | Steeltoe Version | Release Date       | End of Life Date | .NET Runtime Version  |
 | ---------------- | ------------       | ---------------- | --------------------  |
+| 4.1.0            | January 30, 2026   | January 2027     | .NET 8 - 10 | 
 | 4.0.0            | September 4, 2025  | September 2028   | .NET 8 - 9 | 
 | 3.3.0            | September 4, 2025  | September 2026   | .NET 6 - 8* | 
 | 3.2.0            | May 26, 2022       | May 26, 2023     | .NET Core 3.1, .NET 5 - 6 |
