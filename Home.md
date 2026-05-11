@@ -1,16 +1,14 @@
-* [Introduction](#introduction)
+* [Overview](#overview)
 * [Project Repositories](#project-repositories)
 * [Releases](#releases)
-* [Release Types](#release-types)
 * [Getting Started](#getting-started)
 * [Getting the Code](#getting-the-code)
 * [Contributing](#contributing)
-* [Governance Model](#governance-model)
-* [Licenses](#licenses)
+* [Licenses and Affiliations](#licenses-and-affiliations)
 
-## Introduction
+## Overview
 
-Steeltoe is an open-source project aimed at developing cloud-native .NET microservice applications. This project provides libraries that follow similar development patterns from well-known and proven microservice libraries like Netflix OSS, Spring Cloud and others.
+Steeltoe is an open-source project aimed at developing cloud-native .NET microservice applications. This project provides libraries that follow similar development patterns from well-known microservice libraries like Netflix OSS, Spring Cloud, and others.
 
 Steeltoe libraries are built on top of .NET APIs.
 
@@ -21,31 +19,32 @@ Steeltoe libraries are built on top of .NET APIs.
 Today, most Steeltoe components work in a stand-alone environment, as well as on cloud platforms (Kubernetes and Cloud Foundry).
 
 Steeltoe components are built for .NET developers to quickly leverage some of the basic patterns typically found in highly scalable and resilient distributed applications.
+
 Key features include:
 
 * External (optionally encrypted) configuration using [Spring Cloud Config Server](https://docs.spring.io/spring-cloud-config/docs/current/reference/html/)
 * Service discovery with [Netflix Eureka](https://spring.io/projects/spring-cloud-netflix) and [HashiCorp Consul](https://www.consul.io/)
-* Management endpoints (compatible with [actuators](https://docs.spring.io/spring-boot/docs/current/reference/html/actuator.html)), providing system info (such as versions, configuration, service container contents, mapped routes and HTTP traffic), heap/thread dumps, health checks, exporting metrics to [Prometheus](https://prometheus.io/), and changing log levels at runtime.
+* Management endpoints (compatible with [actuators](https://docs.spring.io/spring-boot/reference/actuator/endpoints.html)), providing system info (such as versions, configuration, service container contents, mapped routes and HTTP traffic), heap/thread dumps, health checks, exporting metrics to [Prometheus](https://prometheus.io/), and changing log levels at runtime.
 * Connectivity to databases (such as [SQL Server](https://www.microsoft.com/sql-server)/[Azure SQL](https://azure.microsoft.com/products/azure-sql), [Cosmos DB](https://azure.microsoft.com/products/cosmos-db/), [MongoDB](https://www.mongodb.com/), [Redis](https://redis.io/), [RabbitMQ](https://www.rabbitmq.com/), [PostgreSQL](https://www.postgresql.org/), and [MySQL](https://www.mysql.com/)), including support for [Entity Framework Core](https://learn.microsoft.com/ef/core/)
-* Single sign-on, JWT and Certificate auth with [Cloud Foundry](https://www.cloudfoundry.org/)
+* Single sign-on, JWT, and Certificate authentication with [Cloud Foundry](https://www.cloudfoundry.org/)
 
 [Steeltoe is freely available](https://www.nuget.org/packages?q=Steeltoe) for production application usage today. Be sure to visit the [official Steeltoe site](https://steeltoe.io/).
 
 ## Project Repositories
 
-Steeltoe is fully open-source and can be found under the [SteeltoeOSS organization on GitHub](https://github.com/SteeltoeOSS).
+Steeltoe is open-source and can be found under the [SteeltoeOSS organization on GitHub](https://github.com/SteeltoeOSS).
 
 ### Steeltoe Core Components
 
 These are located in the [Steeltoe](https://github.com/SteeltoeOSS/Steeltoe) repository:
 
 * Configuration - configuration providers that extend the reach of .NET Configuration services
-* Common - common packages used by other Steeltoe components
-* Connectors - simplify the process of configuring and using back-end services locally and in the cloud
-* Discovery - register and discover services locally and in the cloud
-* Logging - view and change minimum log levels at runtime
+* Common - shared packages used by other Steeltoe components
+* Connectors - packages for configuring and connecting to backend services locally and in the cloud
+* Discovery - service registration and discovery, locally and in the cloud
+* Logging - dynamic log level management at runtime
 * Management - monitoring and management endpoints for web applications
-* Security - simplify integration of security services provided by the cloud platform
+* Security - integration with cloud platform security services
 
 ### Other Repositories
 
@@ -64,11 +63,11 @@ These are located in the [Steeltoe](https://github.com/SteeltoeOSS/Steeltoe) rep
 ## Releases
 
 Steeltoe releases are [listed](https://github.com/SteeltoeOSS/Steeltoe/releases) in the Steeltoe repository and are available on [NuGet.org](https://www.nuget.org/profiles/SteeltoeOSS).
-For ongoing work, see the [issue milestones](https://github.com/SteeltoeOSS/Steeltoe/milestones) or [access pre-release packages](https://github.com/SteeltoeOSS/Steeltoe?tab=readme-ov-file#pre-release-packages).
+For ongoing work, see the [issue milestones](https://github.com/SteeltoeOSS/Steeltoe/milestones) or the [pre-release packages](https://github.com/SteeltoeOSS/Steeltoe?tab=readme-ov-file#pre-release-packages).
 
 ### Release Types
 
-* **Beta** (for example: beta1, beta2 ...)
+* **Beta** (for example: beta1, beta2, ...)
    A beta is a release that contains a subset of the full features planned for a release. Beta releases allow significant changes to be tested earlier in the release cycle. A beta release is not meant for production environments.
 * **Release Candidate** (for example: rc1, rc2, ...)
    A release candidate contains a full feature set and is available to the community for finding any last-minute major issues before the GA version is released. There could still be source code changes to fix defects, changes to documentation, and test cases, but these releases are generally considered production-grade and (until a GA release is available) their usage is supported in production environments.
@@ -83,11 +82,11 @@ For ongoing work, see the [issue milestones](https://github.com/SteeltoeOSS/Stee
 
 ## Contributing
 
-The Steeltoe project welcomes contributions on GitHub both by filing issues and through PRs. You are also welcome to join our discussions on [Slack](https://slack.steeltoe.io/)
+The Steeltoe project welcomes contributions on GitHub both by filing issues and through PRs. You are also welcome to join our [discussions on GitHub](https://github.com/SteeltoeOSS/Steeltoe/discussions).
 
 Check out the [contributing guidelines](https://github.com/SteeltoeOSS/.github/blob/main/CONTRIBUTING.md) page to see how you can get involved and contribute to Steeltoe.
 
-Also, its worth noting the Steeltoe project has adopted the code of conduct defined by the [Contributor Covenant](https://contributor-covenant.org/).
+The Steeltoe project has adopted the code of conduct defined by the [Contributor Covenant](https://contributor-covenant.org/).
 If you'd like more information, see the [.NET Foundation Code of Conduct](https://www.dotnetfoundation.org/code-of-conduct) write-up.
 
 ## Getting the Code
@@ -97,20 +96,16 @@ The development of the next Steeltoe version occurs in the `main` branch of the 
 The source code for released versions can be found by their [git tag](https://github.com/SteeltoeOSS/Steeltoe/tags).
 For each released major version, a branch is available that contains the latest changes for that version. For example: `2.x`, `3.x`, `4.x`.
 
-Similar branches exist in other repositories. For example, the `main` branch in [Samples](https://github.com/SteeltoeOSS/Samples) builds against the development NuGet feed, which is populated from the Steeltoe `main` branch. In contrast, its `2.x`, `3.x` and `4.x` branches build against the latest related Steeltoe version on nuget.org.
+Similar branches exist in other repositories. For example, the `main` branch in [Samples](https://github.com/SteeltoeOSS/Samples) builds against the development NuGet feed, which is populated from the Steeltoe `main` branch. In contrast, its `2.x`, `3.x`, and `4.x` branches build against the latest related Steeltoe version on NuGet.org.
 
 ### Building from Source
 
-Steeltoe components can be built from source with a recent version of the [.NET SDK](https://dotnet.microsoft.com/download/visual-studio-sdks) on Windows, Linux or macOS. Any IDE that supports .NET is expected to work. Core contributors regularly use Visual Studio, Visual Studio Code, and JetBrains Rider. Visual Studio Solution Filter (`.slnf`) files are provided for each component, along with a single `.slnx` file that contains all components.
+Steeltoe components can be built from source with a recent version of the [.NET SDK](https://dotnet.microsoft.com/download) on Windows, Linux, or macOS. Any IDE that supports .NET is expected to work. Core contributors regularly use Visual Studio, Visual Studio Code, and JetBrains Rider. Visual Studio Solution Filter (`.slnf`) files are provided for each component, along with a single `.slnx` file that contains all components.
 
-### Running the tests
+### Running the Tests
 
-Running the integration tests requires Config Server and Eureka to be running. See [here](https://github.com/SteeltoeOSS/Samples/blob/main/CommonTasks.md) for how to start them.
+Running the integration tests requires Config Server and Eureka to be running. See the [CommonTasks guide](https://github.com/SteeltoeOSS/Samples/blob/main/CommonTasks.md) for how to start them.
 
-## Governance Model
+## Licenses and Affiliations
 
-As a member of the [.NET Foundation](https://dotnetfoundation.org/), the Steeltoe project has adopted a [project governance](https://github.com/dotnet/home/blob/master/governance/project-governance.md) model in line with the recommendations made by the Foundation.
-
-## Licenses
-
-The Steeltoe project uses the [Apache License Version 2.0](https://github.com/SteeltoeOSS/.github/blob/main/LICENSE.md) license for all of its code. See the [contribution licensing](https://github.com/SteeltoeOSS/.github/blob/main/contributing-docs/contributing-license.md) document for more details.
+The Steeltoe project is a member of the [.NET Foundation](https://dotnetfoundation.org/) and is licensed under the [Apache License, Version 2.0](https://github.com/SteeltoeOSS/.github/blob/main/LICENSE.md). See the [contribution licensing](https://github.com/SteeltoeOSS/.github/blob/main/contributing-docs/contributing-license.md) document for more details.
