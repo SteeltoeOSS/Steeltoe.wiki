@@ -104,7 +104,7 @@ Steeltoe components can be built from source with a recent version of the [.NET 
 
 ### Running the Tests
 
-Running the integration tests requires Config Server and Eureka to be running. See the [CommonTasks guide](https://github.com/SteeltoeOSS/Samples/blob/main/CommonTasks.md) for how to start them.
+Running the integration tests requires Config Server and Eureka to be running. Run `docker-compose up` to start the containers.
 
 ## Licenses and Affiliations
 
