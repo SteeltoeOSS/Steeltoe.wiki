@@ -104,7 +104,7 @@ Steeltoe components can be built from source with a recent version of the [.NET 
 
 ### Running the Tests
 
-Running the integration tests requires Config Server and Eureka to be running. Run `docker-compose up` to start the containers.
+Running the integration tests requires Config Server and Eureka to be running. Run `docker-compose up --wait --detach` to start the containers.
 
 ## Licenses and Affiliations
 
