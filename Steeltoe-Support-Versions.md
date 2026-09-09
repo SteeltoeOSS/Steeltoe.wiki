@@ -34,10 +34,11 @@ The following table groups releases by major release line. Each row for a major 
 | Steeltoe Version | Status | Release Date | End of Life Date | .NET Runtime Version |
 | --- | --- | --- | --- | --- |
 | **Steeltoe 4** | Active | September 4, 2025 | at least September 4, 2028 | |
+| &nbsp;&nbsp;4.3.0 | | September 9, 2026 | | .NET 8 - 10 |
 | &nbsp;&nbsp;4.2.0 | | May 28, 2026 | | .NET 8 - 10 |
 | &nbsp;&nbsp;4.1.0 | | January 30, 2026 | | .NET 8 - 10 |
 | &nbsp;&nbsp;4.0.0 | | September 4, 2025 | | .NET 8 - 9 |
-| **Steeltoe 3** | Active | August 21, 2020 | September 4, 2026 | |
+| **Steeltoe 3** | End of Life | August 21, 2020 | September 4, 2026 | |
 | &nbsp;&nbsp;3.4.0 | | May 28, 2026 | | .NET 8 |
 | &nbsp;&nbsp;3.3.0 | | September 4, 2025 | | .NET 6 - 8 [*](#footnote1) |
 | &nbsp;&nbsp;3.2.0 | | May 26, 2022 | | .NET Core 3.1, .NET 5 - 6 |
