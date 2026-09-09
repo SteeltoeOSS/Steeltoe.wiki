@@ -33,7 +33,7 @@ All Steeltoe packages are produced by CI pipelines.
 
 1. In [NetCoreToolTemplates](https://github.com/SteeltoeOSS/NetCoreToolTemplates):
    - Update active/default Steeltoe versions in [.template.config](https://github.com/SteeltoeOSS/NetCoreToolTemplates/tree/main/src/Content/NetCoreTool.Template.WebApi/CSharp/.template.config).
-   - Update Steeltoe versions used in tests by editing `SteeltoeVersion.cs` and `TemplateOptions.cs‎`.
+   - Update Steeltoe versions used in tests by editing `SteeltoeVersion.cs`, `TemplateOptions.cs‎` and `ProjectOptionTest.ToSteeltoeEnum`.
    - Bump the `VersionPrefix`.
    - Create a new GitHub release with a tag that matches the `VersionPrefix` (pushes to NuGet.org).
 
