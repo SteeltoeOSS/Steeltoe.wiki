@@ -62,6 +62,7 @@ All Steeltoe packages are produced by CI pipelines.
 1. In [Samples](https://github.com/SteeltoeOSS/Samples):
    - Open a pull request to merge changes back into long-lived branches, such as `3.x` and `4.x`.
      Check for references to `github.com/SteeltoeOSS/Steeltoe` and ensure all links point to the proper branches.
+   - Create/push a git tag.
 
 > [!TIP]
 > After each `stage-prod-swap` workflow run, consider using the corresponding `Build and stage` workflow to overwrite the retired production site (which was demoted to the staging slot) once the new version is confirmed stable.
